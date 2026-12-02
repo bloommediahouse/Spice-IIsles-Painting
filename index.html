@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Spice Isles Painting, Inc.</title>
+<meta name="description" content="Spice Isles Painting, Inc. — residential and commercial painting in Pompano Beach, serving Miami-Dade, Broward and Palm Beach counties. Coloring your future bright.">
+<script>
+/* Site expires 7 days after 2026-12-02 16:41 (America/Sao_Paulo) */
+window.SITE_EXPIRES=Date.parse('2026-12-09T16:41:00-03:00');
+if(Date.now()>=window.SITE_EXPIRES)document.documentElement.classList.add('expired');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: bright, proud, crafted — a painter's showroom, not a template.
+   IDEA: the page is a freshly primed wall; rollers paint the logo's rainbow roof onto it.
+   PICTURE: six rollers laying down rainbow stripes; a grey house you repaint with your finger.
+   COLOUR and TYPE: primer cream, eagle black, logo magenta + orange, rainbow accents; Montserrat (logo face) + Inter.
+   LAYOUT: centered hero wall, interactive reveal, chip fan deck, sideways gallery, painted process line, contact on a pastel wall. */
+:root{color-scheme:light;--wall:#f6efe4;--wall2:#eee3d2;--ink:#17161a;--mute:#5c5862;--mag:#c8256d;--org:#f2791f;
+ --r1:#e4262b;--r2:#f58025;--r3:#fbcf1b;--r4:#5cb83c;--r5:#1f86e0;--r6:#6a3fa3;--sky:#cfe2e8;--line:#e2d6c3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.04;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,54px);font-weight:900;letter-spacing:-.025em}
+h3{font-size:20px;font-weight:800}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(64px,9vw,120px) max(5vw,18px);position:relative}
+.lead{font-size:17px;color:var(--mute);max-width:60ch}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:800 14px Montserrat;color:var(--mag);margin-bottom:16px}
+.eyebrow i{display:inline-flex;height:8px;width:48px;border-radius:8px;background:linear-gradient(90deg,var(--r1),var(--r2),var(--r3),var(--r4),var(--r5),var(--r6))}
+.rb{background:linear-gradient(90deg,var(--r1),var(--r2) 22%,var(--r3) 40%,var(--r4) 58%,var(--r5) 78%,var(--r6));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shift 6s linear infinite alternate}
+@keyframes shift{to{background-position:100% 0}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:800 15.5px Montserrat,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px)}
+.btn.main{background:var(--ink);color:#fff;box-shadow:0 14px 30px -14px #17161a}
+.btn.main::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--r1),var(--r2),var(--r3),var(--r4),var(--r5),var(--r6));transform:translateY(101%);transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:0}
+.btn.main:hover::after{transform:none}.btn>span{position:relative;z-index:1}
+.btn.line{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.mag{background:var(--mag);color:#fff;box-shadow:0 14px 30px -14px var(--mag)}
+:focus-visible{outline:3px solid var(--r5);outline-offset:3px}
+
+/* progress roller */
+.prog{position:fixed;top:0;left:0;height:6px;width:0;z-index:70;background:linear-gradient(90deg,var(--r1),var(--r2),var(--r3),var(--r4),var(--r5),var(--r6));background-size:100vw 100%;border-radius:0 6px 6px 0}
+.prog::after{content:"";position:absolute;right:-7px;top:-3px;width:14px;height:12px;border-radius:4px;background:#fff;box-shadow:0 0 0 2px var(--ink)}
+
+/* header */
+header{position:fixed;inset:6px 0 auto;z-index:60;transition:transform .4s,background .3s}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:10px max(3vw,12px);padding:8px 10px 8px 16px;border-radius:22px;transition:background .3s,box-shadow .3s}
+header.solid .nav{background:#fffffff0;backdrop-filter:blur(14px);box-shadow:0 14px 40px -22px #3b2a1499}
+header.hide{transform:translateY(-120%)}
+.brand img{height:56px;width:auto}
+.links{display:flex;gap:4px;align-items:center}
+.links a{text-decoration:none;font:700 14.5px Montserrat;padding:10px 14px;border-radius:999px;transition:background .2s}
+.links a:not(.btn):hover{background:var(--wall2)}
+.links .btn{min-height:46px;margin-left:8px}
+.burger{display:none;width:48px;height:48px;border:0;border-radius:14px;background:var(--ink);color:#fff;cursor:pointer}
+@media(max-width:900px){.burger{display:grid;place-items:center}.brand img{height:46px}
+ .links{position:fixed;left:12px;right:12px;top:86px;flex-direction:column;align-items:stretch;padding:12px;background:#fff;border-radius:22px;box-shadow:0 30px 60px -24px #0007;transform:translateY(-10px) scale(.98);opacity:0;pointer-events:none;transition:.25s}
+ .links.open{transform:none;opacity:1;pointer-events:auto}.links a{padding:14px}.links .btn{margin:6px 0 0}}
+
+/* hero */
+.hero{padding:150px max(4vw,14px) 0;text-align:center;overflow:hidden;position:relative}
+.hero .top{max-width:980px;margin:0 auto;position:relative;z-index:3}
+.hero h1{font-size:clamp(44px,8vw,112px);font-weight:900;letter-spacing:-.04em;line-height:.98}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.hero h1 .w>span{display:inline-block;transform:translateY(110%);animation:up 1s cubic-bezier(.2,.85,.2,1) forwards;animation-delay:calc(.15s + var(--i)*.09s)}
+@keyframes up{to{transform:none}}
+.hero p.sub{font-size:clamp(17px,1.7vw,20px);color:var(--mute);max-width:54ch;margin:22px auto 28px;opacity:0;animation:fade .8s .8s forwards}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;opacity:0;animation:fade .8s 1s forwards}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.rating{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-weight:600;color:var(--mute);font-size:14.5px;opacity:0;animation:fade .8s 1.2s forwards}
+.rating b{color:var(--ink);font:900 18px Montserrat}.stars{color:#f5b301;letter-spacing:2px}
+.wallrow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.6vw,22px);max-width:1240px;margin:clamp(40px,6vw,70px) auto 0;height:clamp(260px,36vw,440px);position:relative}
+.stripe{position:relative;cursor:pointer;border:0;padding:0;background:none}
+.stripe .paint{position:absolute;inset:0 0 auto;height:var(--len);background:var(--c);transform:scaleY(0);transform-origin:top;border-radius:4px 4px 0 0;
+ background-image:repeating-linear-gradient(0deg,#ffffff10 0 2px,#0000 2px 7px),linear-gradient(90deg,#00000014,#0000 18%,#0000 82%,#00000018);
+ -webkit-mask:radial-gradient(10px 14px at 20% 100%,#000 98%,#0000) 0 100%/100% 100% no-repeat,linear-gradient(#000 0 0) top/100% calc(100% - 7px) no-repeat;}
+.stripe .paint::after{content:"";position:absolute;left:62%;top:calc(100% - 2px);width:9px;height:26px;border-radius:0 0 9px 9px;background:var(--c)}
+.roller{position:absolute;left:50%;top:0;width:min(118%,150px);translate:-50% -22%;pointer-events:none;filter:drop-shadow(0 16px 14px #3b2a1440)}
+.roller svg{width:100%;height:auto;display:block;overflow:visible}
+.painting .paint{animation:paint 1.5s cubic-bezier(.55,0,.25,1) forwards;animation-delay:var(--d)}
+.painting .roller{animation:roll 1.5s cubic-bezier(.55,0,.25,1) forwards,bob 3s 3s ease-in-out infinite alternate;animation-delay:var(--d),calc(var(--d) + 1.6s)}
+@keyframes paint{to{transform:scaleY(1)}}
+@keyframes roll{to{top:var(--len)}}
+@keyframes bob{to{translate:-50% -28%}}
+.roller .cyl{animation:spin .35s linear infinite;animation-play-state:paused}
+.painting .roller .cyl{animation-play-state:running;animation-iteration-count:5;animation-delay:var(--d)}
+@keyframes spin{to{stroke-dashoffset:-20}}
+.wallhint{position:absolute;right:0;bottom:12px;font:600 13px Inter;color:var(--mute);z-index:2}
+@media(max-width:760px){.bucket{display:none}}
+@media(max-width:600px){.wallrow{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;height:230px}.roller{width:150%}.wallhint{display:none}}
+.bucket{position:absolute;z-index:1;pointer-events:none;will-change:transform}
+.bucket svg{width:100%;height:auto}
+
+/* marquee */
+.marq{display:flex;background:var(--ink);color:#fff;overflow:hidden;padding:20px 0;transform:rotate(-1.5deg);margin:60px -10px 0;position:relative;z-index:4}
+.marq .t{display:inline-flex;gap:46px;white-space:nowrap;animation:mq 34s linear infinite;padding-right:46px;font:900 clamp(20px,2.4vw,30px) Montserrat;letter-spacing:-.01em}
+.marq .t span{display:inline-flex;align-items:center;gap:46px}
+.marq .t span::after{content:"";width:16px;height:16px;border-radius:50%;background:var(--c)}
+@keyframes mq{to{transform:translateX(-100%)}}
+
+/* reveal */
+.reveal-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:900px){.reveal-wrap{grid-template-columns:1fr}}
+.canvasbox{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3;background:#ddd;box-shadow:0 40px 80px -40px #3b2a14aa;touch-action:pan-y;cursor:none;user-select:none}
+.canvasbox img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(.92) brightness(1.08)}
+.canvasbox canvas{position:absolute;inset:0;width:100%;height:100%}
+.rc{position:absolute;left:0;top:0;width:96px;pointer-events:none;translate:-50% -30%;transition:opacity .2s;opacity:0;z-index:3;filter:drop-shadow(0 8px 8px #0005)}
+.canvasbox:hover .rc,.canvasbox.demo .rc{opacity:1}
+.pct{position:absolute;left:16px;top:16px;background:#fff;border-radius:999px;padding:8px 14px;font:800 14px Montserrat;z-index:3;display:flex;gap:8px;align-items:center}
+.pct i{width:60px;height:8px;border-radius:8px;background:var(--wall2);overflow:hidden;display:block}
+.pct i b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--r1),var(--r3),var(--r4),var(--r5));transition:width .3s}
+.tip{position:absolute;left:50%;bottom:18px;translate:-50% 0;background:#17161ae6;color:#fff;font:700 14px Montserrat;padding:10px 16px;border-radius:999px;z-index:3;white-space:nowrap;transition:opacity .4s}
+.rbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.swatches{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.swatches button{width:44px;height:44px;border-radius:50%;border:3px solid #fff;background:var(--c);box-shadow:0 0 0 2px var(--line);cursor:pointer;transition:transform .2s}
+.swatches button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink);transform:scale(1.1)}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+@media(max-width:900px){.about{grid-template-columns:1fr}}
+.frames{position:relative;aspect-ratio:1/1.05}
+.frames figure{position:absolute;margin:0;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -30px #3b2a14b0;background:#fff;padding:10px}
+.frames figure img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.frames .f1{inset:0 26% 24% 0;rotate:-3deg}.frames .f2{inset:40% 0 0 34%;rotate:4deg}
+.frames .seal{position:absolute;right:2%;top:2%;width:clamp(110px,14vw,150px);aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 20px 40px -20px #0007;animation:spin2 18s linear infinite}
+.frames .seal img{width:64%;animation:spin2 18s linear infinite reverse}
+.frames .seal svg{position:absolute;inset:0}
+@keyframes spin2{to{rotate:360deg}}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}
+.stat{background:#fff;border-radius:20px;padding:18px 20px;border-top:6px solid var(--c)}
+.stat b{font:900 clamp(32px,3.6vw,44px)/1 Montserrat;display:block}.stat span{color:var(--mute);font-size:14.5px}
+
+/* services fan */
+.svc{background:#fff}
+.svc-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center;margin-top:20px}
+@media(max-width:900px){.svc-wrap{grid-template-columns:1fr}}
+.fan{position:relative;height:clamp(360px,42vw,520px)}
+.chip{position:absolute;left:50%;bottom:4%;width:clamp(104px,11vw,148px);aspect-ratio:1/2.5;margin-left:calc(clamp(104px,11vw,148px)/-2);transform-origin:50% 92%;background:#fff;border-radius:14px;box-shadow:0 18px 40px -18px #3b2a14a0,0 0 0 1px #0000000d;transition:transform .9s cubic-bezier(.3,1.3,.5,1),box-shadow .3s;padding:10px;display:flex;flex-direction:column}
+.chip .sw{flex:1;border-radius:8px;background:var(--c);position:relative;overflow:hidden}
+.chip .sw::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#ffffff38,#0000 40%,#00000022)}
+.chip small{display:block;font:800 11.5px/1.25 Montserrat;margin-top:9px}.chip small em{font-style:normal;color:var(--mute);font-weight:600}
+.chip .pin{position:absolute;left:50%;bottom:5%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#bbb;box-shadow:inset 0 0 0 3px #fff}
+.fan.open .chip{transform:rotate(var(--r))}
+.fan .chip.on{transform:rotate(var(--r)) translateY(-28px) scale(1.06);box-shadow:0 30px 60px -20px #3b2a14d0;z-index:9}
+.slist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.slist button{width:100%;text-align:left;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:start;background:var(--wall);border:2px solid transparent;border-radius:20px;padding:18px 20px;cursor:pointer;font:inherit;color:inherit;transition:border-color .25s,background .25s,transform .25s}
+.slist button .dot{grid-row:span 2;width:40px;height:40px;border-radius:12px;background:var(--c);margin-top:2px}
+.slist button p{margin:0;color:var(--mute);font-size:15px;grid-column:2}
+.slist button[aria-pressed=true],.slist button:hover{border-color:var(--c);background:#fff;transform:translateX(6px)}
+
+/* gallery */
+.ghead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:800 14px Montserrat;cursor:pointer;transition:.2s}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px max(5vw,18px) 18px;margin:0 calc(-1*max(5vw,18px));scrollbar-width:none;cursor:grab}
+.track::-webkit-scrollbar{display:none}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.shot{flex:0 0 auto;height:clamp(320px,44vw,500px);scroll-snap-align:center;position:relative;border:0;padding:0;border-radius:26px;overflow:hidden;background:var(--wall2);cursor:zoom-in;clip-path:inset(0 100% 0 0 round 26px);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+.shot.seen{clip-path:inset(0 0 0 0 round 26px)}
+.shot img{height:100%;width:auto;max-width:none;transition:transform .8s}
+.shot:hover img{transform:scale(1.05)}
+.shot .cap{position:absolute;left:14px;bottom:14px;right:14px;display:flex;align-items:center;gap:10px;color:#fff;font:800 15px Montserrat;text-align:left;text-shadow:0 2px 10px #0008}
+.shot .cap::before{content:"";flex:none;width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px #fff}
+.shot::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(#0000,#000a);pointer-events:none}
+.shot .cap{z-index:1}
+.gnav{display:flex;gap:10px;justify-content:flex-end}
+.gnav button,.rnav button{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:#fff;font:900 18px Montserrat;cursor:pointer;transition:.2s}
+.gnav button:hover,.rnav button:hover{background:var(--ink);color:#fff}
+.shot.hide{display:none}
+.lb{position:fixed;inset:0;z-index:90;background:#120f0cf2;display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-height:82svh;max-width:min(1100px,100%);border-radius:16px}
+.lb button{position:absolute;width:54px;height:54px;border-radius:50%;border:0;background:#fff;font:900 20px Montserrat;cursor:pointer}
+.lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%}.lb .nx{right:18px;top:50%}
+.lb p{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#fff;margin:0;font:700 15px Montserrat}
+
+/* process */
+.proc{position:relative;margin-top:50px}
+.proc svg.path{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.proc svg.path path{fill:none;stroke-width:22;stroke-linecap:round;stroke:url(#rbg)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.proc svg.path{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border-radius:24px;padding:26px;box-shadow:0 20px 40px -30px #3b2a14a0}
+.step:nth-child(even){margin-top:60px}
+@media(max-width:900px){.step:nth-child(even){margin-top:0}}
+.step .n{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:var(--c);color:#fff;font:900 22px Montserrat;margin-bottom:16px;rotate:-6deg}
+.step p{color:var(--mute);margin:8px 0 0;font-size:15.5px}
+
+/* reviews */
+.rev{background:var(--ink);color:#fff;overflow:hidden}
+.rev .lead{color:#c9c3cf}
+.rtop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+.big{display:flex;align-items:center;gap:18px}.big b{font:900 clamp(64px,8vw,96px)/1 Montserrat}.big small{display:block;color:#c9c3cf}
+.rrow{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 2px 20px;scrollbar-width:none}
+.rrow::-webkit-scrollbar{display:none}
+.rcard{flex:0 0 min(420px,86%);scroll-snap-align:start;background:#fff;color:var(--ink);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.rcard::before{content:"";position:absolute;inset:0 0 auto;height:8px;background:var(--c)}
+.rcard q{quotes:none;font-size:16.5px}
+.rcard q::before{content:"\201C";display:block;font:900 64px/0.6 Montserrat;color:var(--c);margin:10px 0 4px}
+.rcard footer{margin-top:auto;display:flex;align-items:center;gap:12px;font-weight:700}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--c);font:900 17px Montserrat}
+.rcard footer small{display:block;color:var(--mute);font-weight:500}
+.rnav{display:flex;gap:10px}.rnav button{border-color:#fff;background:transparent;color:#fff}.rnav button:hover{background:#fff;color:var(--ink)}
+
+/* contact */
+.contact{background:var(--sky)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px)}
+@media(max-width:900px){.cgrid{grid-template-columns:1fr}}
+.info{display:grid;gap:12px;margin-top:28px}
+.info a,.info div{display:flex;gap:14px;align-items:center;text-decoration:none;background:#ffffffb8;border-radius:18px;padding:12px 16px;font-weight:600}
+.info .ic{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--c);color:#fff}
+.info small{display:block;color:var(--mute);font-weight:500;font-size:13px}
+.info a:hover{background:#fff}
+form{background:#fff;border-radius:28px;padding:clamp(22px,3vw,36px);display:grid;gap:14px;box-shadow:0 40px 80px -50px #1b3a46}
+label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:16px Inter;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--wall);color:var(--ink);min-height:50px;width:100%;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--mag);outline:none}
+textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:520px){.two{grid-template-columns:1fr}}
+.out{display:none;background:var(--wall);border-radius:16px;padding:16px;gap:12px}
+.out.on{display:grid}.out pre{white-space:pre-wrap;margin:0;font:14px/1.5 Inter}
+.out .row{display:flex;flex-wrap:wrap;gap:8px}.out .btn{min-height:46px;padding:0 18px;font-size:14px}
+footer.site{padding:50px max(5vw,18px) 90px;text-align:center}
+footer.site img{width:min(260px,60vw);margin:0 auto 14px}
+footer.site p{color:var(--mute);font-size:14px;margin:6px 0}
+
+/* reveal on scroll */
+.in{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.in.seen{opacity:1;transform:none}
+.splat{position:fixed;z-index:100;pointer-events:none;width:90px;height:90px;translate:-50% -50%;animation:splat .9s ease-out forwards}
+@keyframes splat{0%{transform:scale(.2) rotate(0);opacity:1}40%{transform:scale(1) rotate(20deg);opacity:.95}100%{transform:scale(1.05) rotate(24deg);opacity:0}}
+
+/* timer + expiry */
+.timer{position:fixed;left:14px;bottom:14px;z-index:65;background:#17161aee;color:#fff;font:600 13px Inter;padding:9px 15px;border-radius:999px;display:flex;gap:8px;align-items:center;box-shadow:0 10px 30px -12px #000a}
+.timer b{font-variant-numeric:tabular-nums;color:var(--r3)}
+#expired{display:none}
+html.expired body>*:not(#expired){display:none!important}
+html.expired #expired{display:grid!important;place-items:center;min-height:100svh;padding:24px;text-align:center;background:var(--wall)}
+#expired img{width:min(260px,60vw);margin:0 auto 20px}
+#expired h1{font-size:clamp(28px,5vw,44px);font-weight:900}#expired p{color:var(--mute)}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ .in{opacity:1;transform:none}.shot{clip-path:none}.marq .t{animation:none}.splat{display:none}}
+</style>
+</head>
+<body>
+<div id="expired" role="alert"><div><img src="img/logo-full.png" alt="Spice Isles Painting, Inc. logo"><h1>This preview has expired</h1><p>The Spice Isles Painting website preview is no longer available.</p></div></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
+
+<header id="hdr">
+ <nav class="nav" aria-label="Main">
+  <a class="brand" href="#home"><img src="img/logo-head.png" alt="Spice Isles Painting, Inc."></a>
+  <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+  <div class="links" id="menu">
+   <a href="#paint">Try it</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a>
+   <a class="btn main" href="tel:+17542137643"><span>Call (754) 213-7643</span></a>
+  </div>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="bucket" data-speed=".25" style="left:3%;top:150px;width:clamp(70px,9vw,130px)" aria-hidden="true"></div>
+ <div class="bucket" data-speed=".45" style="right:4%;top:230px;width:clamp(60px,7vw,110px)" aria-hidden="true"></div>
+ <div class="top">
+  <div class="eyebrow" style="opacity:0;animation:fade .7s .1s forwards"><i></i>Pompano Beach · South Florida</div>
+  <h1 id="h1"></h1>
+  <p class="sub">Residential and commercial painting across Miami-Dade, Broward and Palm Beach. Careful prep, crisp lines, spotless clean-up — delivering quality and lasting results.</p>
+  <div class="cta"><a class="btn main" href="#contact"><span>Get an estimate</span></a><a class="btn line" href="#paint">Paint a house now ↓</a></div>
+  <div class="rating"><span class="stars">★★★★★</span><b>4.9</b> from 11 Google reviews</div>
+ </div>
+ <div class="wallrow" id="wall" aria-label="Decorative paint stripes. Click a stripe to repaint it."></div>
+ <div class="marq" aria-hidden="true"><div class="t" id="mq1"></div><div class="t" id="mq2"></div></div>
+</section>
+
+<section class="band" id="paint">
+ <div class="wrap reveal-wrap">
+  <div class="in">
+   <div class="eyebrow"><i></i>Try it yourself</div>
+   <h2>Grab the roller. <span class="rb">Bring it to life.</span></h2>
+   <p class="lead">This home was painted by our crew. Drag across the photo to roll the color back on — that's the difference a fresh, professional finish makes.</p>
+   <div class="swatches" role="group" aria-label="Roller color tint" id="sw"></div>
+   <div class="rbtns"><button class="btn main" id="all"><span>Paint it all</span></button><button class="btn line" id="reset">Start over</button></div>
+  </div>
+  <div class="canvasbox in" id="cbox">
+   <img src="img/p2.jpg" alt="White Mediterranean-style home with terracotta roof, painted by Spice Isles Painting" id="bw">
+   <canvas id="cv" aria-hidden="true"></canvas>
+   <div class="pct"><span id="pn">0%</span><i><b id="pb"></b></i></div>
+   <div class="tip" id="tip">Drag to paint →</div>
+   <div class="rc" id="rc" aria-hidden="true"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="about" style="padding-top:20px">
+ <div class="wrap about">
+  <div class="frames in">
+   <figure class="f1"><img src="img/p5.jpg" alt="Two-story white residence with balcony and palm trees"></figure>
+   <figure class="f2"><img src="img/p4.jpg" alt="Painter masking and covering a bedroom before painting"></figure>
+   <div class="seal"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="cp" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text font-family="Montserrat" font-weight="800" font-size="8.6" letter-spacing="1.6" fill="#17161a"><textPath href="#cp">COLORING YOUR FUTURE BRIGHT • SINCE DAY ONE •</textPath></text></svg><img src="img/logo-mark.png" alt=""></div>
+  </div>
+  <div class="in">
+   <div class="eyebrow"><i></i>About us</div>
+   <h2>A local crew that treats your walls like a canvas.</h2>
+   <p class="lead">Spice Isles Painting, Inc. is owned and run by Carson Modeste, who has more than 15 years of experience in residential and commercial painting. For over five years our company has served homeowners, condo associations and businesses across Miami-Dade, Broward and Palm Beach counties.</p>
+   <p class="lead">Clients keep mentioning the same things: we show up on time, we protect everything before the first coat, and we leave the place cleaner than we found it.</p>
+   <div class="stats">
+    <div class="stat" style="--c:var(--r1)"><b data-n="15" data-s="+">0</b><span>Years of owner experience</span></div>
+    <div class="stat" style="--c:var(--r3)"><b data-n="4.9" data-d="1">0</b><span>Google rating (11 reviews)</span></div>
+    <div class="stat" style="--c:var(--r4)"><b data-n="5" data-s="+">0</b><span>Years in business</span></div>
+    <div class="stat" style="--c:var(--r5)"><b data-n="3">0</b><span>Counties served</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band svc" id="services">
+ <div class="wrap">
+  <div class="eyebrow in"><i></i>Services</div>
+  <h2 class="in">Pick a service — <span class="rb">we've got the shade.</span></h2>
+  <div class="svc-wrap">
+   <div class="fan" id="fan" aria-hidden="true"></div>
+   <ul class="slist" id="slist"></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="work">
+ <div class="wrap">
+  <div class="ghead">
+   <div><div class="eyebrow in"><i></i>Our work</div><h2 class="in">Fresh coats across<br>South Florida.</h2></div>
+   <div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="ext">Exterior</button><button aria-pressed="false" data-f="int">Interior</button><button aria-pressed="false" data-f="com">Commercial</button></div>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="Project photos"></div>
+  <div class="gnav"><button id="gp" aria-label="Previous photos">←</button><button id="gn" aria-label="Next photos">→</button></div>
+ </div>
+</section>
+
+<section class="band" id="process" style="padding-top:20px">
+ <div class="wrap">
+  <div class="eyebrow in"><i></i>How it works</div>
+  <h2 class="in">From first call to final coat.</h2>
+  <div class="proc" id="proc">
+   <svg class="path" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="rbg"><stop offset="0" stop-color="#e4262b"/><stop offset=".25" stop-color="#f58025"/><stop offset=".45" stop-color="#fbcf1b"/><stop offset=".65" stop-color="#5cb83c"/><stop offset=".85" stop-color="#1f86e0"/><stop offset="1" stop-color="#6a3fa3"/></linearGradient></defs><path id="pp" d="M20 120 C 160 20, 260 260, 380 170 S 600 40, 700 200 S 900 260, 985 90" opacity=".35"/></svg>
+   <div class="steps">
+    <div class="step in" style="--c:var(--r1)"><div class="n">1</div><h3>Call or text us</h3><p>Tell us about your home or building, your timeline and the look you're after.</p></div>
+    <div class="step in" style="--c:var(--r2)"><div class="n">2</div><h3>On-site estimate</h3><p>We visit, inspect the surfaces and give you a clear, honest quote.</p></div>
+    <div class="step in" style="--c:var(--r4)"><div class="n">3</div><h3>Prep &amp; protect</h3><p>Floors and furniture covered, edges masked, cracks and drywall repaired.</p></div>
+    <div class="step in" style="--c:var(--r5)"><div class="n">4</div><h3>Paint &amp; clean up</h3><p>Even, lasting coats — then a full clean-up so you can enjoy it right away.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band rev" id="reviews">
+ <div class="wrap">
+  <div class="rtop">
+   <div><div class="eyebrow in" style="color:#fff"><i></i>Reviews</div><h2 class="in">Neighbors who'd<br>hire us again.</h2></div>
+   <div class="big in"><b>4.9</b><div><div class="stars" style="font-size:22px">★★★★★</div><small>11 reviews on Google</small></div></div>
+  </div>
+  <div class="rrow" id="rrow" tabindex="0" aria-label="Customer reviews"></div>
+  <div class="rnav"><button id="rp" aria-label="Previous review">←</button><button id="rn" aria-label="Next review">→</button></div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap cgrid">
+  <div class="in">
+   <div class="eyebrow"><i></i>Get in touch</div>
+   <h2>Let's color your future <span class="rb">bright.</span></h2>
+   <p class="lead">Call, text or send your project details. We'll get back to you with next steps and a time for your estimate.</p>
+   <div class="info">
+    <a href="tel:+17542137643" style="--c:var(--mag)"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><span><small>Call us</small>(754) 213-7643 · (754) 290-3294</span></a>
+    <a href="mailto:spiceislespainting@gmail.com" style="--c:var(--org)"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small>spiceislespainting@gmail.com</span></a>
+    <a href="https://www.google.com/maps/place/Spiceisles+Painting,+Inc./@26.2628809,-80.0955906,17z/data=!4m6!3m5!1s0x88d8fd5503195555:0x98108626e993effc!8m2!3d26.2628809!4d-80.0955906!16s%2Fg%2F11p0vxmgdx" style="--c:var(--r4)"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Address · open in Google Maps</small>2051 NE 25th St, Pompano Beach, FL 33064</span></a>
+    <a href="https://www.facebook.com/spiceislespainting" style="--c:var(--r5)"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></span><span><small>Follow our work</small>facebook.com/spiceislespainting</span></a>
+   </div>
+  </div>
+  <form id="f" class="in" novalidate>
+   <h3 style="font-size:26px;font-weight:900">Request an estimate</h3>
+   <div class="two"><label>Name<input id="n" autocomplete="name" required></label><label>Phone<input id="ph" type="tel" autocomplete="tel"></label></div>
+   <div class="two"><label>Project type<select id="t"><option>Interior painting</option><option>Exterior painting</option><option>Commercial painting</option><option>Cabinet refinishing</option><option>Drywall repair</option><option>Flooring / tile</option><option>Remodel</option><option>Other</option></select></label><label>City<input id="c" placeholder="Pompano Beach"></label></div>
+   <label>Project details<textarea id="m" placeholder="Rooms, square footage, colors, timeline…"></textarea></label>
+   <button class="btn main" type="submit"><span>Prepare my request</span></button>
+   <div class="out" id="out" aria-live="polite"><pre id="msg"></pre><div class="row"><a class="btn mag" id="em" href="#">Email it</a><a class="btn line" id="sms" href="#">Text it</a><button class="btn line" type="button" id="cp">Copy</button></div></div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="site">
+ <img src="img/logo-full.png" alt="Spice Isles Painting, Inc. — Coloring your future bright. Delivering quality and lasting results.">
+ <p>2051 NE 25th St, Pompano Beach, FL 33064 · (754) 213-7643</p>
+ <p>© <span id="yr"></span> Spice Isles Painting, Inc. All rights reserved.</p>
+</footer>
+
+<div class="timer" id="timer">Preview available for <b id="tl">7d 00h 00m 00s</b></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project photo"><button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous photo">←</button><img alt=""><button class="nx" aria-label="Next photo">→</button><p></p></div>
+
+<script>
+{
+const IM=window.IMG||{},S=n=>IM[n]||'img/'+n;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RB=['#e4262b','#f58025','#fbcf1b','#5cb83c','#1f86e0','#6a3fa3'];
+
+/* headline split */
+const words=['Coloring','your','future','<span class="rb">bright.</span>'];
+$('#h1').innerHTML=words.map((w,i)=>`<span class="w"><span style="--i:${i}">${w}</span></span>`).join(' ');
+
+/* roller svg */
+const roller=c=>`<svg viewBox="0 0 140 190"><rect x="8" y="4" width="124" height="40" rx="14" fill="#fbf7f0"/><rect class="cyl" x="8" y="4" width="124" height="40" rx="14" fill="none" stroke="#e9e0d1" stroke-width="3" stroke-dasharray="4 6"/><rect x="8" y="30" width="124" height="14" rx="7" fill="${c}"/><path d="M132 24h6v30H72v40" fill="none" stroke="#9aa0a6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="64" y="92" width="16" height="12" rx="3" fill="#e4262b"/><rect x="62" y="102" width="20" height="84" rx="10" fill="#1d1c20"/></svg>`;
+const bucket=(c,lab)=>`<svg viewBox="0 0 120 130"><ellipse cx="60" cy="24" rx="48" ry="12" fill="#cfd3d8"/><path d="M12 24v80c0 9 22 16 48 16s48-7 48-16V24" fill="#e7eaee"/><path d="M12 60h96v34c0 8-22 14-48 14S12 102 12 94z" fill="${c}"/><ellipse cx="60" cy="24" rx="44" ry="10" fill="${c}"/><path d="M14 22C14 -8 106 -8 106 22" fill="none" stroke="#9aa0a6" stroke-width="4"/><path d="M78 30c4 12 0 18 2 26" stroke="${c}" stroke-width="8" stroke-linecap="round"/></svg>`;
+$$('.bucket').forEach((b,i)=>b.innerHTML=bucket(i?RB[4]:RB[2]));
+
+/* hero wall */
+const lens=[92,78,100,70,88,82];
+$('#wall').innerHTML=RB.map((c,i)=>`<button class="stripe" style="--c:${c};--len:${lens[i]}%;--d:${(.5+i*.16).toFixed(2)}s" aria-label="Repaint stripe ${i+1}"><span class="paint"></span><span class="roller">${roller(c)}</span></button>`).join('')+'<span class="wallhint">Tip: click a stripe to repaint it</span>';
+requestAnimationFrame(()=>$('#wall').classList.add('painting'));
+let ci=0;
+$$('.stripe').forEach((s,i)=>s.addEventListener('click',()=>{
+ ci=(ci+1)%RB.length;const nc=RB[(i+ci+1)%RB.length];
+ s.style.setProperty('--c',nc);s.querySelector('svg rect:nth-of-type(3)').setAttribute('fill',nc);
+ s.style.setProperty('--d','0s');$('#wall').classList.remove('painting');void s.offsetWidth;$('#wall').classList.add('painting');
+}));
+
+/* marquee */
+const mq=['Interior painting','Exterior painting','Commercial painting','Cabinet refinishing','Drywall repair','Popcorn ceiling removal','Fence & deck painting','Flooring & tile'];
+const mqh=mq.map((t,i)=>`<span style="--c:${RB[i%6]}">${t}</span>`).join('');$('#mq1').innerHTML=mqh;$('#mq2').innerHTML=mqh;
+
+/* interactive repaint */
+const cv=$('#cv'),cx=cv.getContext('2d'),box=$('#cbox'),mask=document.createElement('canvas'),mx=mask.getContext('2d'),col=new Image();
+col.src=S('p2.jpg');let W=0,H=0,dpr=1,last=null,tint=null,done=false,touched=false,strokes=0;
+$('#rc').innerHTML=roller('#c8256d');
+const tints=[[null,'Original'],['#e4262b','Red'],['#f58025','Orange'],['#fbcf1b','Yellow'],['#5cb83c','Green'],['#1f86e0','Blue'],['#6a3fa3','Purple']];
+$('#sw').innerHTML=tints.map(([c,n],i)=>`<button aria-pressed="${i===0}" style="--c:${c||'conic-gradient(#e4262b,#fbcf1b,#5cb83c,#1f86e0,#6a3fa3,#e4262b)'};background:${c||'conic-gradient(#e4262b,#fbcf1b,#5cb83c,#1f86e0,#6a3fa3,#e4262b)'}" aria-label="${n} tint" data-i="${i}"></button>`).join('');
+$$('#sw button').forEach(b=>b.onclick=()=>{$$('#sw button').forEach(x=>x.setAttribute('aria-pressed',x===b));tint=tints[+b.dataset.i][0];$('#rc').innerHTML=roller(tint||'#c8256d');draw()});
+const size=()=>{const r=box.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);const old=W?mask:null;let tmp;if(old){tmp=document.createElement('canvas');tmp.width=mask.width;tmp.height=mask.height;tmp.getContext('2d').drawImage(mask,0,0)}
+ W=cv.width=mask.width=Math.round(r.width*dpr);H=cv.height=mask.height=Math.round(r.height*dpr);if(tmp)mx.drawImage(tmp,0,0,W,H);draw()};
+const cover=(img,w,h)=>{const s=Math.max(w/img.naturalWidth,h/img.naturalHeight),iw=img.naturalWidth*s,ih=img.naturalHeight*s;return[(w-iw)/2,(h-ih)/2,iw,ih]};
+const draw=()=>{if(!W||!col.complete)return;cx.globalCompositeOperation='source-over';cx.clearRect(0,0,W,H);cx.drawImage(mask,0,0);cx.globalCompositeOperation='source-in';cx.drawImage(col,...cover(col,W,H));
+ if(tint){cx.globalCompositeOperation='color';cx.fillStyle=tint;cx.globalAlpha=.55;cx.fillRect(0,0,W,H);cx.globalAlpha=1;cx.globalCompositeOperation='destination-in';cx.drawImage(mask,0,0)}cx.globalCompositeOperation='source-over'};
+const brush=(a,b)=>{const w=Math.max(70,W*.11);mx.save();mx.strokeStyle='#000';mx.lineCap='round';mx.lineJoin='round';mx.lineWidth=w;mx.beginPath();mx.moveTo(a.x,a.y);mx.lineTo(b.x,b.y);mx.stroke();
+ mx.globalAlpha=.5;mx.lineWidth=w*1.12;mx.setLineDash([3,7]);mx.stroke();mx.restore();draw();if(++strokes%6===0)measure()};
+const measure=()=>{const d=mx.getImageData(0,0,W,H).data;let on=0,n=0;for(let y=4;y<H;y+=Math.max(6,H/60|0))for(let x=4;x<W;x+=Math.max(6,W/80|0)){n++;if(d[(y*W+x)*4+3]>120)on++}
+ const p=Math.round(on/n*100);$('#pn').textContent=p+'%';$('#pb').style.width=p+'%';if(p>=72&&!done)finish()};
+const finish=()=>{done=true;let a=0;const step=()=>{a+=.05;mx.globalAlpha=.12;mx.fillRect(0,0,W,H);mx.globalAlpha=1;draw();if(a<1)requestAnimationFrame(step);else{mx.fillRect(0,0,W,H);draw();$('#pn').textContent='100%';$('#pb').style.width='100%';splash(box)}};step()};
+const pos=e=>{const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*dpr,y:(e.clientY-r.top)*dpr,cx:e.clientX-r.left,cy:e.clientY-r.top}};
+const moveRc=p=>{$('#rc').style.left=p.cx+'px';$('#rc').style.top=p.cy+'px'};
+box.addEventListener('pointermove',e=>{const p=pos(e);moveRc(p);if(last&&(e.buttons||e.pointerType!=='mouse')){brush(last,p);last=p}});
+box.addEventListener('pointerdown',e=>{touched=true;$('#tip').style.opacity=0;last=pos(e);brush(last,{x:last.x+1,y:last.y})});
+['pointerup','pointerleave','pointercancel'].forEach(t=>box.addEventListener(t,()=>{last=null;measure()}));
+$('#all').onclick=()=>{touched=true;$('#tip').style.opacity=0;finish()};
+$('#reset').onclick=()=>{mx.clearRect(0,0,W,H);done=false;draw();measure();};
+const demo=()=>{if(touched||RM)return;box.classList.add('demo');let t=0;const pts=[];for(let i=0;i<=40;i++){const k=i/40;pts.push({x:W*(.12+.76*k),y:H*(.55+.18*Math.sin(k*Math.PI*2.2))})}
+ const run=()=>{if(touched){box.classList.remove('demo');return}if(t>0)brush(pts[t-1],pts[t]);moveRc({cx:pts[t].x/dpr,cy:pts[t].y/dpr});if(++t<pts.length)setTimeout(run,28);else{box.classList.remove('demo');measure()}};run()};
+col.onload=()=>size();addEventListener('resize',()=>{clearTimeout(window.__rs);window.__rs=setTimeout(size,150)});
+if(col.complete)size();
+
+/* services fan */
+const svc=[
+ ['Island Red','SIP-01','#e4262b','Interior painting','Walls, ceilings, trim, doors and stairways with sharp lines and an even, lasting finish.'],
+ ['Nutmeg Orange','SIP-02','#f58025','Exterior painting','Stucco, siding, garage doors, fences and decks — finishes made for Florida sun and rain.'],
+ ['Mango Yellow','SIP-03','#fbcf1b','Commercial painting','Offices, clinics, condos and multi-story buildings, scheduled around your business.'],
+ ['Palm Green','SIP-04','#5cb83c','Cabinets & specialty','Cabinet repainting and refinishing, concrete staining and textured coatings.'],
+ ['Atlantic Blue','SIP-05','#1f86e0','Prep & drywall','Drywall repair and texture, popcorn ceiling and wallpaper removal before the paint.'],
+ ['Orchid Purple','SIP-06','#6a3fa3','Floors & remodeling','Flooring and tile installation, floor coatings, plus kitchen and bath remodels.']];
+const ang=[-36,-22,-8,8,22,36];
+$('#fan').innerHTML=svc.map(([n,code,c],i)=>`<div class="chip" style="--c:${c};--r:${ang[i]}deg;z-index:${i}"><div class="sw"></div><small>${esc(n)}<br><em>${code}</em></small><span class="pin"></span></div>`).join('');
+$('#slist').innerHTML=svc.map(([n,code,c,t,d],i)=>`<li><button style="--c:${c}" aria-pressed="false" data-i="${i}"><span class="dot"></span><h3>${esc(t)}</h3><p>${esc(d)}</p></button></li>`).join('');
+const chips=$$('#fan .chip');
+$$('#slist button').forEach(b=>{const on=()=>{$$('#slist button').forEach(x=>x.setAttribute('aria-pressed',x===b));chips.forEach((c,i)=>c.classList.toggle('on',i===+b.dataset.i))};b.addEventListener('mouseenter',on);b.addEventListener('focus',on);b.addEventListener('click',on)});
+
+/* gallery */
+const pics=[['p2.jpg','ext','Mediterranean home exterior',0],['p3.jpg','com','Community recreation room',4],['p5.jpg','ext','Two-story residence',3],['p0.jpg','int','Living area & staircase',2],['p1.jpg','com','Multi-story building',5],['p6.jpg','ext','Detached garage',4],['p4.jpg','int','Bedroom prep & masking',1],['p7.jpg','ext','Garage & stucco',2],['p8.jpg','com','Eye care center',0],['p9.jpg','int','Ceiling refinish',5]];
+$('#track').innerHTML=pics.map(([f,c,t,k],i)=>`<button class="shot" data-c="${c}" data-i="${i}" style="--c:${RB[k]}" aria-label="View ${esc(t)}"><img src="${S(f)}" alt="${esc(t)}" loading="lazy" draggable="false"><span class="cap">${esc(t)}</span></button>`).join('');
+const track=$('#track');
+$$('.filters button').forEach(b=>b.addEventListener('click',()=>{$$('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ $$('.shot').forEach(s=>{s.classList.toggle('hide',b.dataset.f!=='all'&&s.dataset.c!==b.dataset.f)});track.scrollTo({left:0,behavior:'smooth'})}));
+const gstep=d=>track.scrollBy({left:d*track.clientWidth*.7,behavior:'smooth'});$('#gp').onclick=()=>gstep(-1);$('#gn').onclick=()=>gstep(1);
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')gstep(1);if(e.key==='ArrowLeft')gstep(-1)});
+let dx=null,sl=0,moved=0;
+track.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dx=e.clientX;sl=track.scrollLeft;moved=0});
+addEventListener('pointermove',e=>{if(dx===null)return;const d=e.clientX-dx;moved=Math.max(moved,Math.abs(d));if(moved>5)track.classList.add('drag');track.scrollLeft=sl-d});
+addEventListener('pointerup',()=>{dx=null;setTimeout(()=>track.classList.remove('drag'),0)});
+const lb=$('#lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');let cur=0,lastB=null;
+const vis=()=>$$('.shot:not(.hide)').map(b=>+b.dataset.i);
+const show=i=>{cur=i;li.src=S(pics[i][0]);li.alt=pics[i][2];lp.textContent=pics[i][2]};
+const lstep=d=>{const v=vis(),p=v.indexOf(cur);show(v[(p+d+v.length)%v.length])};
+const close=()=>{lb.classList.remove('on');lastB&&lastB.focus()};
+track.addEventListener('click',e=>{const b=e.target.closest('.shot');if(!b||moved>5)return;lastB=b;show(+b.dataset.i);lb.classList.add('on');lb.querySelector('.x').focus()});
+lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=()=>lstep(-1);lb.querySelector('.nx').onclick=()=>lstep(1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')lstep(1);if(e.key==='ArrowLeft')lstep(-1)});
+
+/* reviews */
+const revs=[
+ ['Breanna James','2 years ago','Their work is truly exceptional — not only is it of the highest quality, but it’s also completed in a timely manner. Five stars and well worth every penny!'],
+ ['Lauren Hershey','A year ago','I called at 10 PM at night and he came the next morning and did the entire paint job. He’s a man of his word and is on time, reliable, honest and dependable.'],
+ ['Tom Voyles','2 years ago','Carson and his crew did an unbelievably great paint job of my entire living room and also my kitchen. They also made my condo super clean after all the work was done.'],
+ ['Mel Lei','2 years ago','Their work was of the highest quality, with impeccable attention to detail. They were professional, punctual, and completed the job ahead of schedule.'],
+ ['Daria Hastick','2 years ago','Spiceisles Painting did an excellent work for me. They were very professional and did the work in a timely manner. I will definitely call them again.']];
+$('#rrow').innerHTML=revs.map(([n,w,t],i)=>`<article class="rcard" style="--c:${RB[i]}"><div class="stars" aria-label="5 stars">★★★★★</div><q>${esc(t)}</q><footer><span class="av">${esc(n[0])}</span><span>${esc(n)}<small>Google review · ${esc(w)}</small></span></footer></article>`).join('');
+const rrow=$('#rrow'),rs=d=>{const c=rrow.querySelector('.rcard');rrow.scrollBy({left:d*(c.offsetWidth+18),behavior:'smooth'})};
+$('#rp').onclick=()=>rs(-1);$('#rn').onclick=()=>rs(1);rrow.addEventListener('keydown',e=>{if(e.key==='ArrowRight')rs(1);if(e.key==='ArrowLeft')rs(-1)});
+
+/* counters + reveals */
+const count=el=>{const n=+el.dataset.n,d=+(el.dataset.d||0),s=el.dataset.s||'',t0=performance.now();const tk=t=>{const p=Math.min(1,(t-t0)/1500),v=n*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d)+(p===1?s:'');if(p<1)requestAnimationFrame(tk)};requestAnimationFrame(tk)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('seen');
+ t.querySelectorAll('[data-n]').forEach(count);if(t.id==='cbox')setTimeout(demo,600);if(t.id==='fan')t.classList.add('open');io.unobserve(t)}),{threshold:.2});
+$$('.in,.shot,#fan').forEach(el=>io.observe(el));
+if(RM)$('#fan').classList.add('open');
+
+/* scroll effects */
+const hdr=$('#hdr'),prog=$('#prog'),pp=$('#pp'),proc=$('#proc'),bks=$$('.bucket');let ly=0;
+const plen=pp.getTotalLength();pp.style.strokeDasharray=plen;pp.style.strokeDashoffset=plen;pp.setAttribute('opacity','1');
+const onScroll=()=>{const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;prog.style.width=(y/max*100)+'%';
+ hdr.classList.toggle('solid',y>30);hdr.classList.toggle('hide',y>ly&&y>500&&!$('#menu').classList.contains('open'));ly=y;
+ if(!RM)bks.forEach(b=>b.style.transform=`translateY(${y*b.dataset.speed}px) rotate(${y*b.dataset.speed*.08}deg)`);
+ const r=proc.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.3)));pp.style.strokeDashoffset=plen*(1-k)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* menu */
+const bg=$('.burger'),menu=$('#menu');bg.onclick=()=>{const o=menu.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+menu.addEventListener('click',e=>{if(e.target.closest('a')){menu.classList.remove('open');bg.setAttribute('aria-expanded',false)}});
+
+/* paint splats on click */
+const splatSvg=c=>`<svg viewBox="0 0 100 100"><path fill="${c}" d="M50 18c8 0 9 10 16 8s10-12 16-6-4 12 0 18 14 4 12 12-12 4-12 12 10 12 4 18-12-2-18 2-4 14-14 14-8-12-14-12-14 8-18 2 4-12 0-18-12-4-10-12 12-6 12-14-8-12-2-18 12 2 18-2 2-14 12-14z"/><circle cx="12" cy="20" r="5" fill="${c}"/><circle cx="90" cy="86" r="4" fill="${c}"/><circle cx="86" cy="10" r="3" fill="${c}"/></svg>`;
+function splash(at){if(RM)return;const r=at.getBoundingClientRect?at.getBoundingClientRect():null;for(let i=0;i<5;i++){const s=document.createElement('div');s.className='splat';s.innerHTML=splatSvg(RB[i]);s.style.left=(r.left+Math.random()*r.width)+'px';s.style.top=(r.top+Math.random()*r.height)+'px';s.style.animationDelay=i*90+'ms';document.body.appendChild(s);setTimeout(()=>s.remove(),1300)}}
+let sc=0;addEventListener('pointerdown',e=>{if(RM||e.target.closest('input,textarea,select,#cbox,.lb,.track,label'))return;const s=document.createElement('div');s.className='splat';s.innerHTML=splatSvg(RB[sc++%6]);s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),1000)});
+
+/* form */
+$('#f').addEventListener('submit',e=>{e.preventDefault();const v=id=>$('#'+id).value.trim();
+ if(!v('n')){$('#n').focus();$('#n').style.borderColor='var(--r1)';return}$('#n').style.borderColor='';
+ const txt=`Hi Spice Isles Painting! My name is ${v('n')}.\nProject: ${v('t')}${v('c')?' in '+v('c'):''}.\n${v('m')?'Details: '+v('m')+'\n':''}${v('ph')?'Best number: '+v('ph'):''}`.trim();
+ $('#msg').textContent=txt;$('#em').href='mailto:spiceislespainting@gmail.com?subject='+encodeURIComponent('Estimate request – '+v('t'))+'&body='+encodeURIComponent(txt);
+ $('#sms').href='sms:+17542137643?&body='+encodeURIComponent(txt);$('#out').classList.add('on')});
+$('#cp').onclick=async()=>{try{await navigator.clipboard.writeText($('#msg').textContent);$('#cp').textContent='Copied ✓'}catch{$('#cp').textContent='Select & copy'}};
+$('#yr').textContent=new Date().getFullYear();
+
+/* expiry timer */
+const tl=$('#tl'),pad=n=>String(n).padStart(2,'0');
+const tickT=()=>{const ms=window.SITE_EXPIRES-Date.now();if(ms<=0){document.documentElement.classList.add('expired');scrollTo(0,0);clearInterval(tt);return}
+ const s=Math.floor(ms/1000);tl.textContent=`${Math.floor(s/86400)}d ${pad(Math.floor(s%86400/3600))}h ${pad(Math.floor(s%3600/60))}m ${pad(s%60)}s`};
+const tt=setInterval(tickT,1000);tickT();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+# Deploys the Spice Isles Painting preview to GitHub Pages and takes it down
+# automatically once EXPIRES_AT has passed (7 days after publishing).
+#
+# After expiry this workflow:
+#   1. deploys ONLY the "preview expired" page (the real site is no longer served),
+#   2. deletes index.html and img/ from the main branch and adds an EXPIRED marker,
+# so every later push or re-run also serves only the expired page.
+#
+# Requirement: Settings > Pages > Build and deployment > Source = "GitHub Actions".
+
+name: Deploy 7-day preview
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "*/10 * * * *"   # checks every ~10 minutes (GitHub may delay scheduled runs)
+  workflow_dispatch:
+
+permissions:
+  contents: write    # only used to remove the site files after expiry
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  EXPIRES_AT: "2026-12-09T19:41:00Z"   # = 9 Dec 2026, 16:41 in Brasília (UTC-3)
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Check expiry
+        id: state
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          now=$(date -u +%s)
+          exp=$(date -u -d "$EXPIRES_AT" +%s)
+          expired=false; [ "$now" -ge "$exp" ] && expired=true
+          done=false; [ -f EXPIRED ] && done=true
+          run=true
+          # Scheduled runs only act once: at the first check after expiry.
+          if [ "$EVENT" = "schedule" ] && { [ "$expired" = false ] || [ "$done" = true ]; }; then run=false; fi
+          echo "expired=$expired" >> "$GITHUB_OUTPUT"
+          echo "done=$done" >> "$GITHUB_OUTPUT"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+          echo "now=$(date -u -Is) expires=$EXPIRES_AT expired=$expired done=$done run=$run"
+
+      - name: Remove site files from the repository
+        if: steps.state.outputs.run == 'true' && steps.state.outputs.expired == 'true' && steps.state.outputs.done == 'false'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -r --quiet --ignore-unmatch index.html img
+          date -u -Is > EXPIRED
+          git add EXPIRED
+          git commit -m "Preview expired: remove site files"
+          git push
+
+      - name: Build
+        if: steps.state.outputs.run == 'true'
+        env:
+          EXPIRED: ${{ steps.state.outputs.expired }}
+        run: |
+          rm -rf _site && mkdir _site
+          if [ "$EXPIRED" = "true" ]; then
+            cp expired/index.html _site/index.html
+            cp expired/index.html _site/404.html
+            cp expired/logo.png _site/logo.png
+          else
+            cp index.html _site/
+            cp -r img _site/
+          fi
+          printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
+          ls -R _site
+
+      - name: Configure Pages
+        if: steps.state.outputs.run == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        if: steps.state.outputs.run == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy
+        id: deployment
+        if: steps.state.outputs.run == 'true'
+        uses: actions/deploy-pages@v4
