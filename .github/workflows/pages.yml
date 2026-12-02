@@ -6,7 +6,9 @@
 #   2. deletes index.html and img/ from the main branch and adds an EXPIRED marker,
 # so every later push or re-run also serves only the expired page.
 #
-# Requirement: Settings > Pages > Build and deployment > Source = "GitHub Actions".
+# Recommended: Settings > Pages > Build and deployment > Source = "GitHub Actions".
+# (With "Deploy from a branch", the site still goes down: step 2 replaces the root
+#  index.html with the expired page and the branch build publishes it.)
 
 name: Deploy 7-day preview
 
@@ -65,8 +67,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git rm -r --quiet --ignore-unmatch index.html img
+          # Root now holds only the expired page, so a branch-based Pages build serves it too.
+          cp expired/index.html index.html
+          cp expired/index.html 404.html
+          cp expired/logo.png logo.png
           date -u -Is > EXPIRED
-          git add EXPIRED
+          git add EXPIRED index.html 404.html logo.png
           git commit -m "Preview expired: remove site files"
           git push
 
